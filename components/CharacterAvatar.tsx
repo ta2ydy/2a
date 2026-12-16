@@ -206,30 +206,34 @@ export default function CharacterAvatar({
 
   const renderAccessory = () => {
     switch (traits.accessory) {
-      case 'glasses':
+      case 'glasses': {
+        const frameColor = traits.glassesColor || '#334155';
         return (
-          <g stroke="#334155" strokeWidth="2.4" fill="none">
+          <g stroke={frameColor} strokeWidth="2.6" fill="none">
             <rect
-              x="36"
-              y="53"
-              width="19"
-              height="14"
-              rx="5"
+              x="35"
+              y="52"
+              width="20"
+              height="15"
+              rx="6.5"
               fill="#FFFFFF"
-              fillOpacity="0.18"
+              fillOpacity="0.22"
             />
             <rect
               x="65"
-              y="53"
-              width="19"
-              height="14"
-              rx="5"
+              y="52"
+              width="20"
+              height="15"
+              rx="6.5"
               fill="#FFFFFF"
-              fillOpacity="0.18"
+              fillOpacity="0.22"
             />
-            <line x1="55" y1="59" x2="65" y2="59" />
+            <path d="M55 59 Q60 56 65 59" strokeLinecap="round" />
+            <line x1="30" y1="58" x2="35" y2="58" strokeLinecap="round" />
+            <line x1="85" y1="58" x2="90" y2="58" strokeLinecap="round" />
           </g>
         );
+      }
       case 'freckles':
         return (
           <g fill="#C26A4A" opacity="0.65">

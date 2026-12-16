@@ -25,6 +25,7 @@ export interface CharacterAvatarTraits {
   backdropColor: string;
   eyeColor: string;
   accessory?: 'glasses' | 'freckles' | 'headband' | 'cap' | 'star-pin' | 'bow';
+  glassesColor?: string;
 }
 
 export interface CharacterSuffixes {

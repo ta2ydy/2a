@@ -64,7 +64,6 @@ export const CHARACTERS: Character[] = [
       shirtAccent: '#FDE68A',
       backdropColor: '#FEF3C7',
       eyeColor: '#3F2E21',
-      accessory: 'glasses',
     },
     suffixes: {
       genitive: "İsmail'in",
@@ -256,7 +255,7 @@ export const CHARACTERS: Character[] = [
       shirtAccent: '#FDE68A',
       backdropColor: '#FEF3C7',
       eyeColor: '#1C1917',
-      accessory: 'glasses',
+      accessory: 'star-pin',
     },
     suffixes: {
       genitive: "Ebrar'ın",
@@ -328,7 +327,8 @@ export const CHARACTERS: Character[] = [
       shirtAccent: '#99F6E4',
       backdropColor: '#CCFBF1',
       eyeColor: '#292524',
-      accessory: 'star-pin',
+      accessory: 'glasses',
+      glassesColor: '#0F766E',
     },
     suffixes: {
       genitive: "Yağmur'un",
