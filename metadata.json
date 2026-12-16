@@ -1,0 +1,6 @@
+{
+  "name": "Sayı Macerası",
+  "description": "8-10 yaş grubu çocuklar için eğlenceli, oyunlaştırılmış Türkçe toplama ve çıkarma matematik macerası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
